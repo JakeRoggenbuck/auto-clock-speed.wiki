@@ -33,8 +33,6 @@ sudo acs run --quiet
 ## Subcommands
 
 ### available-govs
-<details><summary>more (click to expand)</summary>
-<p>
 
 Normal
 ```sh
@@ -49,12 +47,7 @@ performance
 powersave
 ```
 
-</p>
-</details>
-
 ### cpus
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -75,12 +68,7 @@ cpu2 590444
 cpu3 627150
 ```
 
-</p>
-</details>
-
 ### freq
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -98,8 +86,6 @@ Raw
 </details>
 
 ### govs
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -116,12 +102,7 @@ powersave
 powersave
 ```
 
-</p>
-</details>
-
 ### power
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -135,12 +116,7 @@ Raw
 open 0 false
 ```
 
-</p>
-</details>
-
 ### speeds
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -157,12 +133,7 @@ Raw
 579120
 ```
 
-</p>
-</details>
-
 ### temp
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -179,12 +150,7 @@ Raw
 29050
 ```
 
-</p>
-</details>
-
 ### turbo
-<details><summary>more</summary>
-<p>
 
 Normal
 ```sh
@@ -198,11 +164,6 @@ Raw
 true
 ```
 
-</p>
-</details>
-
-<br>
-
 # Set
 
 ## Perms
@@ -211,8 +172,6 @@ Note that all of the set commands require sudo.
 ## Subcommand
 
 ### available-govs
-<details><summary>more (click to expand)</summary>
-<p>
 
 Normal use
 ```sh
@@ -224,8 +183,5 @@ Fancy set script
 ```sh
 sudo acs set gov $(acs get available-govs --raw | dmenu)
 ```
-
-</p>
-</details>
 
 <br>
