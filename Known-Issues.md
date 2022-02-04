@@ -1,0 +1,1 @@
+These are the known issues with Auto Clock speed, we are looking into fixing them.
