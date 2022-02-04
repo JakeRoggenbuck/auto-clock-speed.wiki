@@ -9,8 +9,6 @@ acs monitor
 acs monitor --delay 1000
 ```
 
-<br>
-
 # Run
 Run will edit governor
 ```sh
@@ -47,6 +45,8 @@ performance
 powersave
 ```
 
+<br>
+
 ### cpus
 
 Normal
@@ -68,6 +68,8 @@ cpu2 590444
 cpu3 627150
 ```
 
+<br>
+
 ### freq
 
 Normal
@@ -82,8 +84,7 @@ Raw
 597471
 ```
 
-</p>
-</details>
+<br>
 
 ### govs
 
@@ -102,6 +103,8 @@ powersave
 powersave
 ```
 
+<br>
+
 ### power
 
 Normal
@@ -115,6 +118,7 @@ Raw
 ~ λ acs get power --raw
 open 0 false
 ```
+<br>
 
 ### speeds
 
@@ -132,6 +136,7 @@ Raw
 566880
 579120
 ```
+<br>
 
 ### temp
 
@@ -149,6 +154,7 @@ Raw
 20000
 29050
 ```
+<br>
 
 ### turbo
 
@@ -163,6 +169,7 @@ Raw
 ~ λ acs get turbo --raw
 true
 ```
+<br>
 
 # Set
 
