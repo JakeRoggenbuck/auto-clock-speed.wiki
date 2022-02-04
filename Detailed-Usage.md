@@ -1,20 +1,4 @@
-# Example Usage
-```sh
-# Monitor mode
-acs monitor
-
-# Run as root
-sudo acs run
-
-# Get all speeds
-acs get speeds
-
-# Select gov from dmenu
-sudo acs set gov $(acs get available-govs --raw | dmenu)
-```
-
-# Detailed Usage
-## Monitor
+# Monitor
 Monitor will not edit anything
 ```sh
 # Show the min, max, and current cpu frequency
@@ -27,7 +11,7 @@ acs monitor --delay 1000
 
 <br>
 
-## Run
+# Run
 Run will edit governor
 ```sh
 # Run requires sudo because it edits the gov
@@ -41,12 +25,12 @@ sudo acs run --quiet
 
 <br>
 
-## Get
+# Get
 
-### Flags
+## Flags
 `--raw` is the only used flag for the `get` command.
 
-### Subcommands
+## Subcommands
 
 ### available-govs
 <details><summary>more (click to expand)</summary>
@@ -219,12 +203,12 @@ true
 
 <br>
 
-## Set
+# Set
 
-### Perms
+## Perms
 Note that all of the set commands require sudo.
 
-### Subcommand
+## Subcommand
 
 ### available-govs
 <details><summary>more (click to expand)</summary>
@@ -245,22 +229,3 @@ sudo acs set gov $(acs get available-govs --raw | dmenu)
 </details>
 
 <br>
-
-## Help
-```sh
-Automatic CPU frequency scaler and power saver
-
-USAGE:
-    acs <SUBCOMMAND>
-
-FLAGS:
-    -h, --help       Prints help information
-    -V, --version    Prints version information
-
-SUBCOMMANDS:
-    get        Get a specific value or status
-    help       Prints this message or the help of the given subcommand(s)
-    monitor    Monitor each cpu, it's min, max, and current speed, along with the governor
-    run        Run the daemon, this checks and edit your cpu's speed
-    set
-```
