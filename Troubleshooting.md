@@ -1,5 +1,3 @@
-# troubleshooting
-
 ## SELinux - Stuck in Powersave
 
 Possible platforms with issue: RHEL, Fedora, CentOS, RockyLinux, QubesOS, Debian, Ubuntu and OpenSUSE
