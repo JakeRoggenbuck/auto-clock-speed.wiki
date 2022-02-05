@@ -34,6 +34,6 @@ Version 0.1.7 latest main
 type=AVC msg=audit(num.993:136): avc: denied { read open } for pid=1054 comm="(acs)" path="/home/name/.cargo/bin/acs" dev="drive" ino=2438319 scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:object_r:user_home_t:s0 tclass=file permissive=0
 ```
 
-## Solution
+### Solution
 https://github.com/JakeRoggenbuck/auto-clock-speed/issues/166#issuecomment-1028408438
 
