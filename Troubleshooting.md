@@ -2,18 +2,23 @@ This page is for intructions to troubleshoot known issues
 
 # Issues
 
-## SELinux - Stuck in Powersave
+## SELinux Access Denial
 
-Possible platforms with issue: RHEL, Fedora, CentOS, RockyLinux, QubesOS, Debian, Ubuntu and OpenSUSE
+### Platforms affected:
+
+RHEL, Fedora, CentOS, RockyLinux, QubesOS, Debian, Ubuntu and OpenSUSE
 
 Initial bug report posted for search engine indexing for problem solving: 
 https://github.com/JakeRoggenbuck/auto-clock-speed/issues/166
 
-**Describe the bug**
+### Description
 
 SELinux (a Linux kernel-based security module) will prevent acs from accessing required documents
 
+### To Check
+
 **To Reproduce**
+
 Use acs in monitor `acs monitor` mode or edit mode `sudo acs run`
 
 **Expected behavior**
