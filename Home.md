@@ -1,6 +1,6 @@
 Welcome to the auto-clock-speed wiki!
 
-# Program Overview
+# Overview
 
 Auto Clock Speed is a utility to check stats about your CPU, and auto regulate clock speeds to help with either performance or battery life.
 
