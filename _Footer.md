@@ -1,6 +1,6 @@
-Made with ☕ by JakeRoggenbuck, Shuzhengz, and Camerooooon
+### Made with ☕ by JakeRoggenbuck, Shuzhengz, and Camerooooon
 
-Source Code [<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Git-icon-white.svg" width="25"/>](https://github.com/JakeRoggenbuck/auto-clock-speed)
+### Source Code [<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Git-icon-white.svg" width="25"/>](https://github.com/JakeRoggenbuck/auto-clock-speed)
 
 
 [<img src="https://avatars.githubusercontent.com/u/35516367?v=4" width="25"/>](https://github.com/JakeRoggenbuck) 
