@@ -2,6 +2,8 @@ This page is for intructions to troubleshoot known issues
 
 # Issues
 
+These are the issues that we have a solution for
+
 ## SELinux Access Denial
 
 ### Platforms affected:
