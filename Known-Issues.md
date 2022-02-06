@@ -1,6 +1,6 @@
 These are the known issues with Auto Clock speed, we are looking into fixing them.
 
-Information about throubleshooting can be found in the (troubleshooting page)[https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting]
+Information about throubleshooting can be found in the [troubleshooting page](https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting)
 
 If you encounter a new issue that is not documented, it would be great if you can report it in the project [issues page](https://github.com/JakeRoggenbuck/auto-clock-speed/issues)
 
@@ -12,7 +12,7 @@ If you found a fix for an issue, please do create a [pull request](https://githu
 
 ### SELinux preventing file access
 
-See solution in (troubleshooting page)[https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting#selinux-access-denial]
+See solution in [troubleshooting page](https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting#selinux-access-denial)
 
 ## Issues with solutions in the works
 
