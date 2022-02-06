@@ -15,7 +15,7 @@ https://github.com/JakeRoggenbuck/auto-clock-speed/issues/166
 
 ### Description
 
-SELinux (a Linux kernel-based security module) will prevent acs from accessing required documents
+SELinux (a Linux kernel-based security module) will prevent acs from accessing required files
 
 ### To Check
 
