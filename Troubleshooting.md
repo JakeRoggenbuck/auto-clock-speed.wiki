@@ -1,3 +1,7 @@
+This page is for intructions to troubleshoot known issues
+
+# Issues
+
 ## SELinux - Stuck in Powersave
 
 Possible platforms with issue: RHEL, Fedora, CentOS, RockyLinux, QubesOS, Debian, Ubuntu and OpenSUSE
@@ -7,18 +11,14 @@ https://github.com/JakeRoggenbuck/auto-clock-speed/issues/166
 
 **Describe the bug**
 
-Something broke and acs is now always in powersave in both run and monitor
+SELinux (a Linux kernel-based security module) will prevent acs from accessing required documents
 
 **To Reproduce**
-
-Steps to reproduce the behavior:
-1. Ran command 'sudo acs run' or `acs moniotr -g`
-2. Specific condition `regardless of situation`
-3. See error
+Use acs in monitor `acs monitor` mode or edit mode `sudo acs run`
 
 **Expected behavior**
 
-ACS in powersave regardless of circumstances
+ACS will always display the powersave governor regardless of circumstances
 
 **Screenshots**
 
@@ -28,10 +28,19 @@ ACS in powersave regardless of circumstances
 
 Version 0.1.7 latest main
 
+Error output:
 ```
 type=AVC msg=audit(num.993:136): avc: denied { read open } for pid=1054 comm="(acs)" path="/home/name/.cargo/bin/acs" dev="drive" ino=2438319 scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:object_r:user_home_t:s0 tclass=file permissive=0
 ```
 
 ### Solution
-https://github.com/JakeRoggenbuck/auto-clock-speed/issues/166#issuecomment-1028408438
 
+To see the denied access log, run: `grep "SELinux is preventing" /var/log/messages`
+
+To temperory allow acs access through SELinux:
+```
+# ausearch -c '(acs)' --raw | audit2allow -M my-acs
+# semodule -X 300 -i my-acs.pp
+```
+
+More information about SELinux permission denials on [RedHat's Documentation](https://www.redhat.com/sysadmin/selinux-denial2)
