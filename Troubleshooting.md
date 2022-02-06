@@ -35,7 +35,7 @@ ACS will always display the powersave governor regardless of circumstances
 
 Version 0.1.7 latest main
 
-Error output:
+Example Audit Message:
 ```
 type=AVC msg=audit(num.993:136): avc: denied { read open } for pid=1054 comm="(acs)" path="/home/name/.cargo/bin/acs" dev="drive" ino=2438319 scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:object_r:user_home_t:s0 tclass=file permissive=0
 ```
@@ -50,4 +50,8 @@ To temperory allow acs access through SELinux:
 # semodule -X 300 -i my-acs.pp
 ```
 
-More information about SELinux permission denials on [RedHat's Documentation](https://www.redhat.com/sysadmin/selinux-denial2)
+More information about SELinux permission denials on:
+
+[RedHat's Documentation](https://www.redhat.com/sysadmin/selinux-denial2)
+
+[Redhat's Troubleshooting Guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security-enhanced_linux/chap-security-enhanced_linux-troubleshooting#sect-Security-Enhanced_Linux-Troubleshooting-What_Happens_when_Access_is_Denied)
