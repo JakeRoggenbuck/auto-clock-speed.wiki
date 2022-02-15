@@ -50,6 +50,33 @@ To temperory allow acs access through SELinux:
 # semodule -X 300 -i my-acs.pp
 ```
 
+You can also set SELinux to permissive to allow acs (but also other programs) through
+
+To do so: 
+
+1. Open the /etc/selinux/config file as root by
+
+```
+# sudo vi /etc/selinux/config
+```
+
+2. Configure the SELINUX=permissive option:
+
+```
+# This file controls the state of SELinux on the system.
+# SELINUX= can take one of these three values:
+#       enforcing - SELinux security policy is enforced.
+#       permissive - SELinux prints warnings instead of enforcing.
+#       disabled - No SELinux policy is loaded.
+SELINUX=permissive
+# SELINUXTYPE= can take one of these two values:
+#       targeted - Targeted processes are protected,
+#       mls - Multi Level Security protection.
+SELINUXTYPE=targeted
+```
+
+3. Save the file and reboot the system
+
 More information about SELinux permission denials on:
 
 [RedHat's Documentation](https://www.redhat.com/sysadmin/selinux-denial2)
