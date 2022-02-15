@@ -40,15 +40,21 @@ Example Audit Message:
 type=AVC msg=audit(num.993:136): avc: denied { read open } for pid=1054 comm="(acs)" path="/home/name/.cargo/bin/acs" dev="drive" ino=2438319 scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:object_r:user_home_t:s0 tclass=file permissive=0
 ```
 
-### Solution
-
 To see the denied access log, run: `grep "SELinux is preventing" /var/log/messages`
+
+### Solution 1:
 
 To temperory allow acs access through SELinux:
 ```
 # ausearch -c '(acs)' --raw | audit2allow -M my-acs
 # semodule -X 300 -i my-acs.pp
 ```
+
+### Solution 2:
+
+To allow ACS access through AUDIT2ALLOW, see [RedHat’s documentation](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security-enhanced_linux/sect-security-enhanced_linux-fixing_problems-allowing_access_audit2allow)
+
+### Solution 3:
 
 You can also set SELinux to permissive to allow acs (but also other programs) through
 
@@ -76,6 +82,8 @@ SELINUXTYPE=targeted
 ```
 
 3. Save the file and reboot the system
+
+### More Information
 
 More information about SELinux permission denials on:
 
