@@ -16,4 +16,6 @@ See solution in [troubleshooting page](https://github.com/JakeRoggenbuck/auto-cl
 
 ## Issues with solutions in the works
 
+### Schedutil governor not available
+
 ## Isseus without solutions yet
