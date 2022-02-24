@@ -18,4 +18,6 @@ See solution in [troubleshooting page](https://github.com/JakeRoggenbuck/auto-cl
 
 ### Schedutil governor not available
 
+See [issue 185](https://github.com/JakeRoggenbuck/auto-clock-speed/issues/185)
+
 ## Isseus without solutions yet
