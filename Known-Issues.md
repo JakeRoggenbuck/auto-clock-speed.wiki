@@ -10,9 +10,10 @@ If you found a fix for an issue, please do create a [pull request](https://githu
 
 ## Issues with solutions
 
-### SELinux preventing file access
+### `sudo` runs a different version of the program
 
-See solution in [troubleshooting page](https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting#selinux-access-denial)
+### SELinux preventing file access
+Solution in [troubleshooting page](https://github.com/JakeRoggenbuck/auto-clock-speed/wiki/Troubleshooting#selinux-access-denial)
 
 ## Issues with solutions in the works
 
