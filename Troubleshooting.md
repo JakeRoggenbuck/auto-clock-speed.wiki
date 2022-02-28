@@ -4,6 +4,18 @@ This page is for intructions to troubleshoot known issues
 
 These are the issues that we have a solution for
 
+## `sudo` runs a different version of the program
+
+### Platforms affected:
+
+all linux distros
+
+### Description
+
+Running acs in root mode (using `sudo`) will run a different version of acs, or not at all
+
+see issue [#232](https://github.com/JakeRoggenbuck/auto-clock-speed/issues/232)
+
 ## SELinux Access Denial
 
 ### Platforms affected:
